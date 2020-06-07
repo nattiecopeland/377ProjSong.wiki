@@ -1,2 +1,3 @@
 Welcome to the 377ProjSong wiki!
-![](/Users/jonny/Documents/Song_db-2.png)
+
+![](https://app.diagrams.net/#G1ABE0wifcnePC7xi4ksfpuq81gVatGZZ5)
