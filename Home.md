@@ -1,2 +1,2 @@
 Welcome to the 377ProjSong wiki!
-/Users/jonny/Desktop/Song_db-2.jpg
+![](/Users/jonny/Documents/Song_db-2.png)
